@@ -132,7 +132,9 @@ ol {
 
 .search-form__checkbox-list {
   display: flex;
+  justify-content: space-between;
   gap: 15px;
+  inline-size: 212px;
 }
 
 .search-form__pseudo-checkbox {
@@ -191,15 +193,16 @@ ol {
   display: flex;
   flex-direction: column;
   flex-grow: 1;
-  gap: 26px;
+  gap: 23px;
   min-inline-size: 0;
 }
 
 .title {
+  padding-block-start: 3px;
   font-family: Oswald, sans-serif;
   font-size: 75px;
   font-weight: 700;
-  line-height: 0.94;
+  line-height: 70px;
   text-transform: uppercase;
 }
 
@@ -223,7 +226,7 @@ ol {
 }
 
 .content__list-item {
-  padding: 0 3px;
+  padding: 0 3px 0 2px;
 }
 
 .content__card-link {
@@ -264,7 +267,8 @@ ol {
 }
 
 .content__video-card-title {
-  margin-block-end: 6px;
+  margin-block-end: 4px;
+  padding-block-start: 2px;
   overflow: hidden;
   font-family: Oswald, sans-serif;
   font-size: 30px;
@@ -277,6 +281,7 @@ ol {
 
 .content__video-card-description {
   display: -webkit-box;
+  padding-block-end: 3px;
   overflow: hidden;
   font-size: 18px;
   line-height: 0.9;
