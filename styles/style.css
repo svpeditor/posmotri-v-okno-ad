@@ -53,6 +53,7 @@ ol {
 }
 
 .result__video-container {
+  position: relative;
   block-size: 386px;
   margin-block-end: 16px;
 }
@@ -207,6 +208,7 @@ ol {
 }
 
 .content__list-container {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 30px;
